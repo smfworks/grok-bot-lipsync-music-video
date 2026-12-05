@@ -1,3 +1,5 @@
+![Measured lip-sync music videos with Grok Bot](docs/hero.jpg)
+
 # Grok Bot Lip-Sync Music Video Kit
 
 A kit you point your Grok Bot at to make a music video for **a song you own**. The song plays as one continuous, untouched track. A singer is on camera for the phrases where their mouth genuinely matches the vocal, and the rest of the song is carried by mouth-closed cutaways.
