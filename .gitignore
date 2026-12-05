@@ -6,6 +6,8 @@ projects/
 *.mp3
 *.wav
 *.mp4
+# The README hero is the only media binary kept in the repo.
+!docs/hero.jpg
 # Allow synthetic fixtures under tests/, then re-ignore bytecode.
 # A later negation would otherwise undo the pyc rules.
 !tests/**
