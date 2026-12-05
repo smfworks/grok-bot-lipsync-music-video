@@ -1,0 +1,131 @@
+[
+ {
+  "phrase": "P1a When the world gets loud,",
+  "t0": 154.2,
+  "t1": 157.55,
+  "v1": {
+   "shots": "S2[154.51-157.55]",
+   "med_ms": 300.0,
+   "miss": 0.625,
+   "n": 8,
+   "closed_sing": 0.52
+  },
+  "v2": null
+ },
+ {
+  "phrase": "P1b I find hammer and quiet",
+  "t0": 157.55,
+  "t1": 160.45,
+  "v1": {
+   "shots": "S2[157.55-160.40]",
+   "med_ms": 300.0,
+   "miss": 0.75,
+   "n": 8,
+   "closed_sing": 0.42
+  },
+  "v2": null
+ },
+ {
+  "phrase": "P2a Take what's sharp in my head",
+  "t0": 160.4,
+  "t1": 163.6,
+  "v1": {
+   "shots": "S3[160.40-163.60]",
+   "med_ms": 70.0,
+   "miss": 0.286,
+   "n": 7,
+   "closed_sing": 0.26
+  },
+  "v2": null
+ },
+ {
+  "phrase": "P2b and I set it down beside it",
+  "t0": 163.6,
+  "t1": 166.62,
+  "v1": {
+   "shots": "S3[163.60-166.62]",
+   "med_ms": 120.0,
+   "miss": 0.25,
+   "n": 8,
+   "closed_sing": 0.12
+  },
+  "v2": {
+   "shots": "S3[163.60-166.62]",
+   "med_ms": 25.0,
+   "miss": 0.25,
+   "n": 8,
+   "closed_sing": 0.13
+  }
+ },
+ {
+  "phrase": "P3a Strike by strike, I come back,",
+  "t0": 166.62,
+  "t1": 168.3,
+  "v1": {
+   "shots": "S4[166.66-168.30]",
+   "med_ms": 123.0,
+   "miss": 0.333,
+   "n": 9,
+   "closed_sing": 0.2
+  },
+  "v2": null
+ },
+ {
+  "phrase": "P3b I remember I'm a man",
+  "t0": 168.3,
+  "t1": 170.06,
+  "v1": {
+   "shots": "S4[168.30-170.06]",
+   "med_ms": 300.0,
+   "miss": 0.75,
+   "n": 4,
+   "closed_sing": 0.57
+  },
+  "v2": null
+ },
+ {
+  "phrase": "P4 Not a machine in a shirt and a plan",
+  "t0": 170.06,
+  "t1": 172.85,
+  "v1": {
+   "shots": "S4[170.06-172.85]",
+   "med_ms": 300.0,
+   "miss": 0.778,
+   "n": 9,
+   "closed_sing": 0.16
+  },
+  "v2": null
+ },
+ {
+  "phrase": "P5a Yeah the world gets loud,",
+  "t0": 172.85,
+  "t1": 175.7,
+  "v1": {
+   "shots": "S5[172.88-175.70]",
+   "med_ms": 110.0,
+   "miss": 0.143,
+   "n": 7,
+   "closed_sing": 0.38
+  },
+  "v2": {
+   "shots": "S5[174.40-175.70]",
+   "med_ms": 118.5,
+   "miss": 0.0,
+   "n": 2,
+   "closed_sing": 0.0
+  }
+ },
+ {
+  "phrase": "P5b but I got my own kind of silence",
+  "t0": 175.7,
+  "t1": 178.55,
+  "v1": {
+   "shots": "S5[175.70-178.55]",
+   "med_ms": 140.0,
+   "miss": 0.143,
+   "n": 7,
+   "closed_sing": 0.33
+  },
+  "v2": null
+ }
+]
