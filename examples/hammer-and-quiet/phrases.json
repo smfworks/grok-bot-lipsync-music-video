@@ -1,0 +1,94 @@
+{
+ "_comment": "Exact phrase windows (song seconds) and candidate takes used in the v2 measurement of Hammer and Quiet.",
+ "phrases": [
+  {
+   "id": "P1a",
+   "text": "When the world gets loud,",
+   "t0": 154.2,
+   "t1": 157.55,
+   "candidates": [
+    "S2_t1"
+   ]
+  },
+  {
+   "id": "P1b",
+   "text": "I find hammer and quiet",
+   "t0": 157.55,
+   "t1": 160.45,
+   "candidates": [
+    "S2_t1"
+   ]
+  },
+  {
+   "id": "P2a",
+   "text": "Take what's sharp in my head",
+   "t0": 160.4,
+   "t1": 163.6,
+   "candidates": [
+    "S3_t1",
+    "S3a_t1"
+   ]
+  },
+  {
+   "id": "P2b",
+   "text": "and I set it down beside it",
+   "t0": 163.6,
+   "t1": 166.62,
+   "candidates": [
+    "S3_t1",
+    "S3b_t1"
+   ]
+  },
+  {
+   "id": "P3a",
+   "text": "Strike by strike, I come back,",
+   "t0": 166.62,
+   "t1": 168.3,
+   "candidates": [
+    "S4_t2"
+   ]
+  },
+  {
+   "id": "P3b",
+   "text": "I remember I'm a man",
+   "t0": 168.3,
+   "t1": 170.06,
+   "candidates": [
+    "S4_t2",
+    "S4_t1"
+   ]
+  },
+  {
+   "id": "P4",
+   "text": "Not a machine in a shirt and a plan",
+   "t0": 170.06,
+   "t1": 172.85,
+   "candidates": [
+    "S4_t2",
+    "S4_t1"
+   ]
+  },
+  {
+   "id": "P5a",
+   "text": "Yeah the world gets loud,",
+   "t0": 172.85,
+   "t1": 175.7,
+   "candidates": [
+    "S5_t2",
+    "S5a_t1",
+    "S5_t1"
+   ]
+  },
+  {
+   "id": "P5b",
+   "text": "but I got my own kind of silence",
+   "t0": 175.7,
+   "t1": 178.55,
+   "candidates": [
+    "S5_t2",
+    "S5b_t1",
+    "S5_t1"
+   ]
+  }
+ ]
+}

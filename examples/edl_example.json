@@ -1,0 +1,118 @@
+{
+ "_comment": "Paths are relative to this file. Times are SONG seconds. map: linear song->clip; map_file: a retime.py map. lipsync shots never blend.",
+ "width": 1080,
+ "height": 1920,
+ "fps": 30,
+ "song": "../source/song.mp3",
+ "start": 150.837,
+ "duration": 39.009,
+ "lyrics": "../work/cues.json",
+ "lyric_font": "Anton",
+ "lyric_center_y": 1470,
+ "audio": {
+  "target_lufs": -14.0,
+  "true_peak": -1.5,
+  "fade_in": 0.015,
+  "fade_out": 0.6
+ },
+ "end_card": {
+  "start": 187.6,
+  "title": "SONG TITLE",
+  "lines": [
+   "{{CREDIT_LINE_1}}",
+   "{{CREDIT_LINE_2}}"
+  ]
+ },
+ "shots": [
+  {
+   "in": 150.837,
+   "out": 152.17,
+   "clip": "../clips/S2_t1.mp4",
+   "map": {
+    "song_in": 150.837,
+    "song_out": 152.17,
+    "clip_in": 6.67,
+    "clip_out": 8.0
+   },
+   "label": "face, mouth closed (instrumental bar)"
+  },
+  {
+   "in": 152.17,
+   "out": 154.2,
+   "clip": "../clips/S1_t1.mp4",
+   "map": {
+    "song_in": 152.17,
+    "song_out": 154.2,
+    "clip_in": 0.0,
+    "clip_out": 2.03
+   },
+   "label": "workshop swing"
+  },
+  {
+   "in": 154.2,
+   "out": 157.4,
+   "clip": "../clips/COV_steel_t1.mp4",
+   "map": {
+    "song_in": 154.2,
+    "song_out": 157.4,
+    "clip_in": 0.0,
+    "clip_out": 2.6
+   },
+   "blend": true,
+   "label": "coverage at 0.81x under a failed phrase"
+  },
+  {
+   "in": 157.4,
+   "out": 163.6,
+   "clip": "../clips/COV_fire_t1.mp4",
+   "map": {
+    "song_in": 157.4,
+    "song_out": 163.6,
+    "clip_in": 0.0,
+    "clip_out": 4.0
+   },
+   "blend": true,
+   "label": "coverage at 0.65x"
+  },
+  {
+   "in": 163.6,
+   "out": 166.62,
+   "clip": "../clips/S3_t1.mp4",
+   "map_file": "../work/maps/P2b_S3_t1.json",
+   "lipsync": true,
+   "label": "LIP: and I set it down beside it"
+  },
+  {
+   "in": 166.62,
+   "out": 172.88,
+   "clip": "../clips/S6_t1.mp4",
+   "map": {
+    "song_in": 166.62,
+    "song_out": 172.88,
+    "clip_in": 0.0,
+    "clip_out": 6.0
+   },
+   "blend": true,
+   "label": "hands, 0.96x"
+  },
+  {
+   "in": 172.88,
+   "out": 189.846,
+   "clip": "../clips/S7_t1.mp4",
+   "map": {
+    "song_in": 172.88,
+    "song_out": 189.846,
+    "clip_in": 0.0,
+    "clip_out": 10.2
+   },
+   "blend": true,
+   "crop": [
+    600,
+    1067,
+    52,
+    100
+   ],
+   "label": "illustrative long tail: a 10.2 s coverage clip at 0.6x, the slowest you should go"
+  }
+ ]
+}

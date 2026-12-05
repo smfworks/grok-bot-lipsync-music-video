@@ -1,0 +1,14 @@
+{
+ "_comment": "Copy into your project folder as project.json; paths are relative to it. Used by scripts/run_pipeline.py.",
+ "song": "source/song.mp3",
+ "start": 150.837,
+ "duration": 39.009,
+ "lyrics_full": "source/lyrics_official.txt",
+ "lyrics_section": "source/lyrics_section.txt",
+ "clips": ["clips/S*_t*.mp4"],
+ "phrases": "plan/phrases.json",
+ "edl": "render/edl.json",
+ "out": "final/video_9x16.mp4",
+ "work": "work",
+ "fps": 30
+}
