@@ -1,11 +1,13 @@
 .venv/
 models/
-__pycache__/
-*.pyc
 .pytest_cache/
 work/
 projects/
 *.mp3
 *.wav
 *.mp4
+# Allow synthetic fixtures under tests/, then re-ignore bytecode.
+# A later negation would otherwise undo the pyc rules.
 !tests/**
+__pycache__/
+*.pyc
